@@ -1,6 +1,6 @@
 # Run the Windows build
 
-Download and extract the Windows x64 ZIP from the [private releases](https://github.com/codec-d/cool_fox/releases/latest). Open PowerShell in the extracted folder and point the launcher at your own complete Xbox dump.
+There is no prebuilt Windows ZIP published for this repository yet. Build the executable from this checkout as described under [How to run it](#how-to-run-it), then open PowerShell in the repository folder and point the launcher at your own complete Xbox dump.
 
 ```powershell
 $env:VICTORY_GAME_DIR = 'D:\Games\MyDump'
@@ -44,8 +44,8 @@ Known issues:
 You need Windows 10/11 x64, a CPU with AVX2, a Direct3D 12 GPU with shader model 6.6 and mesh shaders, Rust (the toolchain is pinned), the MSVC build tools, and your own dump of the title.
 
 ```powershell
-git clone https://github.com/avatarmanz/VIctory-4060
-cd VIctory-4060
+git clone https://github.com/Alessiosavi1/Mandy.git
+cd Mandy
 copy victory.example.toml victory.toml      # then set your paths, outside this folder
 cargo build --release --locked -p victory
 .\Play-VIctory.cmd pareto-residency
