@@ -1,6 +1,4 @@
-# VIctory on an RTX 4060 Laptop (8 GB VRAM, 16 GB RAM)
-
-## Run the Windows build
+# Run the Windows build
 
 Download and extract the Windows x64 ZIP from the [private releases](https://github.com/codec-d/cool_fox/releases/latest). Open PowerShell in the extracted folder and point the launcher at your own complete Xbox dump.
 
